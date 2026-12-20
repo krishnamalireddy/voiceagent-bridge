@@ -1,6 +1,6 @@
 {
   "name": "@voiceagent-bridge/server",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "description": "Ready-made Fastify server for VoiceAgent Bridge: REST endpoint for Siri Shortcuts and an Alexa endpoint.",
   "license": "MIT",
   "type": "module",

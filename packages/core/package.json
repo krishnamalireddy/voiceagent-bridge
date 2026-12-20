@@ -1,6 +1,6 @@
 {
   "name": "@voiceagent-bridge/core",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "description": "Provider-independent core for connecting AI agents to voice assistants.",
   "license": "MIT",
   "type": "module",

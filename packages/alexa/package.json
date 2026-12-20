@@ -1,6 +1,6 @@
 {
   "name": "@voiceagent-bridge/alexa",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "description": "Alexa Skills Kit adapter for VoiceAgent Bridge: custom skills, sessions and request verification.",
   "license": "MIT",
   "type": "module",

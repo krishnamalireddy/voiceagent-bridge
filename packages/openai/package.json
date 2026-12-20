@@ -1,6 +1,6 @@
 {
   "name": "@voiceagent-bridge/openai",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "description": "OpenAI agent adapter for VoiceAgent Bridge (also works with OpenAI-compatible APIs).",
   "license": "MIT",
   "type": "module",
