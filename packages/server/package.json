@@ -1,0 +1,47 @@
+{
+  "name": "@voiceagent-bridge/server",
+  "version": "0.0.0",
+  "description": "Ready-made Fastify server for VoiceAgent Bridge: REST endpoint for Siri Shortcuts and an Alexa endpoint.",
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json"
+  },
+  "dependencies": {
+    "@voiceagent-bridge/alexa": "workspace:^",
+    "@voiceagent-bridge/core": "workspace:^",
+    "fastify": "^5.12.10"
+  },
+  "keywords": [
+    "voice",
+    "alexa",
+    "siri",
+    "shortcuts",
+    "fastify",
+    "ai",
+    "agent"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/voiceagent-bridge/voiceagent-bridge.git",
+    "directory": "packages/server"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

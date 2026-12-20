@@ -1,0 +1,12 @@
+{
+  "name": "@voiceagent-bridge/example-basic",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "tsx src/index.ts"
+  },
+  "dependencies": {
+    "@voiceagent-bridge/core": "workspace:*",
+    "@voiceagent-bridge/server": "workspace:*"
+  }
+}

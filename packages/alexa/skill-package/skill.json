@@ -1,0 +1,59 @@
+{
+  "manifest": {
+    "manifestVersion": "1.0",
+    "publishingInformation": {
+      "locales": {
+        "en-US": {
+          "name": "My Assistant",
+          "summary": "Talk to your own AI assistant.",
+          "description": "Connects Alexa to your own AI agent through VoiceAgent Bridge.",
+          "examplePhrases": [
+            "Alexa, open my assistant",
+            "Alexa, ask my assistant about my tasks",
+            "Alexa, ask my assistant to summarize today's news"
+          ],
+          "keywords": ["assistant", "ai", "agent"]
+        },
+        "en-IN": {
+          "name": "My Assistant",
+          "summary": "Talk to your own AI assistant.",
+          "description": "Connects Alexa to your own AI agent through VoiceAgent Bridge.",
+          "examplePhrases": [
+            "Alexa, open my assistant",
+            "Alexa, ask my assistant about my tasks",
+            "Alexa, ask my assistant to summarize today's news"
+          ],
+          "keywords": ["assistant", "ai", "agent"]
+        },
+        "en-GB": {
+          "name": "My Assistant",
+          "summary": "Talk to your own AI assistant.",
+          "description": "Connects Alexa to your own AI agent through VoiceAgent Bridge.",
+          "examplePhrases": [
+            "Alexa, open my assistant",
+            "Alexa, ask my assistant about my tasks",
+            "Alexa, ask my assistant to summarize today's news"
+          ],
+          "keywords": ["assistant", "ai", "agent"]
+        }
+      },
+      "isAvailableWorldwide": false,
+      "testingInstructions": "Development skill for personal use."
+    },
+    "apis": {
+      "custom": {
+        "endpoint": {
+          "uri": "https://YOUR-DOMAIN.example.com/alexa",
+          "sslCertificateType": "Trusted"
+        }
+      }
+    },
+    "privacyAndCompliance": {
+      "allowsPurchases": false,
+      "usesPersonalInfo": false,
+      "isChildDirected": false,
+      "isExportCompliant": true,
+      "containsAds": false
+    }
+  }
+}

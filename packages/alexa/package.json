@@ -1,0 +1,45 @@
+{
+  "name": "@voiceagent-bridge/alexa",
+  "version": "0.0.0",
+  "description": "Alexa Skills Kit adapter for VoiceAgent Bridge: custom skills, sessions and request verification.",
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "skill-package",
+    "README.md"
+  ],
+  "sideEffects": false,
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json"
+  },
+  "dependencies": {
+    "@voiceagent-bridge/core": "workspace:^"
+  },
+  "keywords": [
+    "alexa",
+    "alexa-skill",
+    "voice",
+    "ai",
+    "agent"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/voiceagent-bridge/voiceagent-bridge.git",
+    "directory": "packages/alexa"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

@@ -1,0 +1,33 @@
+name: Bug report
+description: Something doesn't work as documented
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: "Please remove tokens, skill IDs, user IDs and conversation content from anything you paste. Security issues: see SECURITY.md."
+  - type: dropdown
+    id: package
+    attributes:
+      label: Package
+      options: [core, alexa, server, openai, docs, other]
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Package version and Node.js version
+      placeholder: "@voiceagent-bridge/core 0.1.0, Node 22.12"
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Minimal reproduction
+      description: Code or steps. Mocked agents are ideal.
+      render: ts

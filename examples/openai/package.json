@@ -1,0 +1,13 @@
+{
+  "name": "@voiceagent-bridge/example-openai",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "tsx src/index.ts"
+  },
+  "dependencies": {
+    "@voiceagent-bridge/core": "workspace:*",
+    "@voiceagent-bridge/openai": "workspace:*",
+    "@voiceagent-bridge/server": "workspace:*"
+  }
+}

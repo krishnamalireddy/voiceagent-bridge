@@ -1,0 +1,9 @@
+{
+  "name": "@voiceagent-bridge/example-alexa-lambda",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@voiceagent-bridge/alexa": "workspace:*",
+    "@voiceagent-bridge/core": "workspace:*"
+  }
+}

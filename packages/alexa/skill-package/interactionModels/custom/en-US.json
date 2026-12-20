@@ -1,0 +1,65 @@
+{
+  "interactionModel": {
+    "languageModel": {
+      "invocationName": "my assistant",
+      "intents": [
+        {
+          "name": "AskAgentIntent",
+          "slots": [{ "name": "query", "type": "AMAZON.SearchQuery" }],
+          "samples": [
+            "ask {query}",
+            "about {query}",
+            "to {query}",
+            "tell me {query}",
+            "tell me about {query}",
+            "what {query}",
+            "what is {query}",
+            "what are {query}",
+            "who {query}",
+            "who is {query}",
+            "how {query}",
+            "how do i {query}",
+            "when {query}",
+            "where {query}",
+            "why {query}",
+            "can you {query}",
+            "please {query}",
+            "i want to know {query}",
+            "search for {query}",
+            "find {query}",
+            "summarize {query}",
+            "explain {query}",
+            "help me {query}",
+            "give me {query}"
+          ]
+        },
+        {
+          "name": "ContinueIntent",
+          "slots": [],
+          "samples": ["continue", "go on", "keep going", "tell me more", "more", "read more"]
+        },
+        {
+          "name": "CheckResultIntent",
+          "slots": [],
+          "samples": [
+            "what's the result",
+            "what is the result",
+            "give me the result",
+            "is it ready",
+            "are you done",
+            "any update",
+            "check my result"
+          ]
+        },
+        { "name": "AMAZON.HelpIntent", "samples": [] },
+        { "name": "AMAZON.StopIntent", "samples": [] },
+        { "name": "AMAZON.CancelIntent", "samples": [] },
+        { "name": "AMAZON.NavigateHomeIntent", "samples": [] },
+        { "name": "AMAZON.FallbackIntent", "samples": [] },
+        { "name": "AMAZON.YesIntent", "samples": [] },
+        { "name": "AMAZON.NoIntent", "samples": [] }
+      ],
+      "types": []
+    }
+  }
+}
